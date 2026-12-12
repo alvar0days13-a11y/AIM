@@ -1,0 +1,8 @@
+{
+  "name": "mensajero-instantaneo",
+  "version": "1.0.0",
+  "description": "Clon de AIM con salas y chats privados",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
